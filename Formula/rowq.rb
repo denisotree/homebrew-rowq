@@ -2,7 +2,7 @@
 #
 # Lives at Formula/rowq.rb in the tap repository
 #   https://github.com/denisotree/homebrew-rowq
-# (tuitab keeps its own tap, denisotree/homebrew-tuitab, at 0.11.3).
+# (tuitab keeps its own tap, denisotree/homebrew-tuitab, at 0.11.4).
 #
 # Users install via:
 #   brew tap denisotree/rowq
@@ -17,26 +17,26 @@ class Rowq < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/denisotree/rowq/releases/download/v1.0.4/rowq-v1.0.4-aarch64-apple-darwin.tar.gz"
-      sha256 "24e13bf3cc75c385ac08f35e3c9b9cada3d97ebb4e7a5e9cb1008329e72a7e52"
-      version "1.0.4"
+      url "https://github.com/denisotree/rowq/releases/download/v1.0.5/rowq-v1.0.5-aarch64-apple-darwin.tar.gz"
+      sha256 "04298da7ea9b948eef0882a520c14ad432eeda6103334ed52db1d00e39e4e90e"
+      version "1.0.5"
     end
     on_intel do
-      url "https://github.com/denisotree/rowq/releases/download/v1.0.4/rowq-v1.0.4-x86_64-apple-darwin.tar.gz"
-      sha256 "a77c7e7f6593e851f2cd6c25fe495063fae440187cda3b3a17029b7206283b54"
-      version "1.0.4"
+      url "https://github.com/denisotree/rowq/releases/download/v1.0.5/rowq-v1.0.5-x86_64-apple-darwin.tar.gz"
+      sha256 "3dfcec4294bf6344569eda8134fef133feffba99fb0251d78bcc18a740c82d9e"
+      version "1.0.5"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/denisotree/rowq/releases/download/v1.0.4/rowq-v1.0.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a2d24f97e336b8acfd22bd1a28ceb56a8405960c9bcb9a9e3a259e13cf0d5bd9"
-      version "1.0.4"
+      url "https://github.com/denisotree/rowq/releases/download/v1.0.5/rowq-v1.0.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2c992bf64d583bc7147f08f0c64878e01ea47319172e2f525c316599ab5ffa00"
+      version "1.0.5"
     end
     on_intel do
-      url "https://github.com/denisotree/rowq/releases/download/v1.0.4/rowq-v1.0.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cef903a841280c232f18e5531661749baef8cd93ab189078903da2572c3835cb"
-      version "1.0.4"
+      url "https://github.com/denisotree/rowq/releases/download/v1.0.5/rowq-v1.0.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a121510fa341f56211e21981345fec183f177ca96b18524d47e81276da65c8b3"
+      version "1.0.5"
     end
   end
 
