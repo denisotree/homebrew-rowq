@@ -17,26 +17,26 @@ class Rowq < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/denisotree/rowq/releases/download/v1.0.3/rowq-v1.0.3-aarch64-apple-darwin.tar.gz"
-      sha256 "e2e91cdfe82fb027f21a7a102d28137d8adbb23ecde73c0b4de383240f5d6ed5"
-      version "1.0.3"
+      url "https://github.com/denisotree/rowq/releases/download/v1.0.4/rowq-v1.0.4-aarch64-apple-darwin.tar.gz"
+      sha256 "24e13bf3cc75c385ac08f35e3c9b9cada3d97ebb4e7a5e9cb1008329e72a7e52"
+      version "1.0.4"
     end
     on_intel do
-      url "https://github.com/denisotree/rowq/releases/download/v1.0.3/rowq-v1.0.3-x86_64-apple-darwin.tar.gz"
-      sha256 "89d5ecf92fa9dc01baf8523dd4df94dc179555bec053bc0e87fcd66fe17c937f"
-      version "1.0.3"
+      url "https://github.com/denisotree/rowq/releases/download/v1.0.4/rowq-v1.0.4-x86_64-apple-darwin.tar.gz"
+      sha256 "a77c7e7f6593e851f2cd6c25fe495063fae440187cda3b3a17029b7206283b54"
+      version "1.0.4"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/denisotree/rowq/releases/download/v1.0.3/rowq-v1.0.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d9a098a2b6d4ba068399abd6d1286f9e9fedb028cf87cf51e012e91658ba8bdf"
-      version "1.0.3"
+      url "https://github.com/denisotree/rowq/releases/download/v1.0.4/rowq-v1.0.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a2d24f97e336b8acfd22bd1a28ceb56a8405960c9bcb9a9e3a259e13cf0d5bd9"
+      version "1.0.4"
     end
     on_intel do
-      url "https://github.com/denisotree/rowq/releases/download/v1.0.3/rowq-v1.0.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f75ad0655a43201e254c2748abb95f3e996b8cf20d163c066be56a0cebad5ef2"
-      version "1.0.3"
+      url "https://github.com/denisotree/rowq/releases/download/v1.0.4/rowq-v1.0.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cef903a841280c232f18e5531661749baef8cd93ab189078903da2572c3835cb"
+      version "1.0.4"
     end
   end
 
